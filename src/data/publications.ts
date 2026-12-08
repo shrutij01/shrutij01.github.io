@@ -19,6 +19,31 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
+    id: 'joshi2025identifiable',
+    title: 'Sparse Shift Autoencoders for Identifying Concepts from Large Language Model Activations',
+    authors: 'Shruti Joshi, Andrea Dittadi, Sébastien Lachapelle, Dhanya Sridhar',
+    venue: 'Under submission to AISTATS\'27',
+    year: 2026,
+    tags: ['interpretability', 'identifiable-representation-learning', 'causality', 'sparse-autoencoders', 'method'],
+    highlight: true,
+    group: 'thesis',
+    summary: 'Sparse codes over differences between embeddings are identifiable from pairs of observations that vary in several unknown concepts. This yields steering of one concept at a time without supervised contrastive data.',
+    links: [
+      { label: 'arXiv', href: 'https://drive.google.com/file/d/1CESogqUplRAkf5ecfUMcsunzsDAiPmx3/view?usp=sharing' },
+      { label: 'Code', href: 'https://github.com/shrutij01/ssae' }
+    ],
+    bibtex: `@misc{joshi2026sparseshiftautoencodersidentifying,
+      title={Sparse Shift Autoencoders for Identifying Concepts from Large Language Model Activations}, 
+      author={Shruti Joshi and Andrea Dittadi and Sébastien Lachapelle and Dhanya Sridhar},
+      year={2026},
+      eprint={2502.12179},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2502.12179}, 
+}`,
+    abstract: 'Steering methods manipulate the representations of large language models (LLMs) to induce responses that have desired properties, e.g., truthfulness, offering a promising approach for LLM alignment without the need for fine-tuning. Traditionally, steering has relied on supervision, such as from contrastive pairs of prompts that vary in a single target concept, which is costly to obtain and limits the speed of steering research. An appealing alternative is to use unsupervised approaches such as sparse autoencoders (SAEs) to map LLM embeddings to sparse representations that capture human-interpretable concepts. However, without further assumptions, SAEs may not be identifiable: they could learn latent dimensions that entangle multiple concepts, leading to unintentional steering of unrelated properties. We introduce Sparse Shift Autoencoders (SSAEs) that instead map the differences between embeddings to sparse representations. Crucially, we show that SSAEs are identifiable from paired observations that vary in multiple unknown concepts, leading to accurate steering of single concepts without the need for supervision. We empirically demonstrate accurate steering across semi-synthetic and real-world language datasets using Llama-3.1 embeddings.',
+  },
+  {
     id: 'pacela2026stopprobing',
     title: 'Stop Probing, Start Coding: Why Linear Probes and Sparse Autoencoders Fail at Compositional Generalisation',
     authors: 'Shruti Joshi*, Vitória Barin Pacela*, Isabela Camacho, Simon Lacoste-Julien, David Klindt',
@@ -107,31 +132,6 @@ export const publications: Publication[] = [
       },
 }`,
     abstract: 'Interpretability research on large language models (LLMs) has yielded important insights into model behaviour, yet recurring pitfalls persist: findings that do not generalise, and causal interpretations that outrun the evidence. Our position is that causal inference specifies what constitutes a valid mapping from model activations to invariant high-level structures, the data or assumptions needed to achieve it, and the inferences it can support. Specifically, Pearl\'s causal hierarchy clarifies what an interpretability study can justify. Observations establish associations between model behaviour and internal components. Interventions (e.g., ablations or activation patching) support claims how these edits affect a behavioural metric (\eg, average change in token probabilities) over a set of prompts. However, counterfactual claims -- i.e., asking what the model output would have been for the same prompt under an unobserved intervention -- remain largely unverifiable without controlled supervision. We show how causal representation learning (CRL) operationalises this hierarchy, specifying which variables are recoverable from activations and under what assumptions. Together, these motivate a diagnostic framework that helps practitioners select methods and evaluations matching claims to evidence such that findings generalise.',
-  },
-  {
-    id: 'joshi2025identifiable',
-    title: 'Sparse Shift Autoencoders for Identifying Concepts from Large Language Model Activations',
-    authors: 'Shruti Joshi, Andrea Dittadi, Sébastien Lachapelle, Dhanya Sridhar',
-    venue: 'Under submission to NeurIPS\'26',
-    year: 2025,
-    tags: ['interpretability', 'identifiable-representation-learning', 'causality', 'sparse-autoencoders', 'method'],
-    highlight: true,
-    group: 'thesis',
-    summary: 'Sparse codes over differences between embeddings are identifiable from pairs of observations that vary in several unknown concepts. This yields steering of one concept at a time without supervised contrastive data.',
-    links: [
-      { label: 'arXiv', href: 'https://drive.google.com/file/d/1CESogqUplRAkf5ecfUMcsunzsDAiPmx3/view?usp=sharing' },
-      { label: 'Code', href: 'https://github.com/shrutij01/ssae' }
-    ],
-    bibtex: `@misc{joshi2026sparseshiftautoencodersidentifying,
-      title={Sparse Shift Autoencoders for Identifying Concepts from Large Language Model Activations}, 
-      author={Shruti Joshi and Andrea Dittadi and Sébastien Lachapelle and Dhanya Sridhar},
-      year={2026},
-      eprint={2502.12179},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2502.12179}, 
-}`,
-    abstract: 'Steering methods manipulate the representations of large language models (LLMs) to induce responses that have desired properties, e.g., truthfulness, offering a promising approach for LLM alignment without the need for fine-tuning. Traditionally, steering has relied on supervision, such as from contrastive pairs of prompts that vary in a single target concept, which is costly to obtain and limits the speed of steering research. An appealing alternative is to use unsupervised approaches such as sparse autoencoders (SAEs) to map LLM embeddings to sparse representations that capture human-interpretable concepts. However, without further assumptions, SAEs may not be identifiable: they could learn latent dimensions that entangle multiple concepts, leading to unintentional steering of unrelated properties. We introduce Sparse Shift Autoencoders (SSAEs) that instead map the differences between embeddings to sparse representations. Crucially, we show that SSAEs are identifiable from paired observations that vary in multiple unknown concepts, leading to accurate steering of single concepts without the need for supervision. We empirically demonstrate accurate steering across semi-synthetic and real-world language datasets using Llama-3.1 embeddings.',
   },
   {
     id: 'mueller2025isolationentanglement',
